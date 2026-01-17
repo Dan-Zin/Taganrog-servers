@@ -1,0 +1,9 @@
+## Large generated assets / local data
+/tiles/*.mbtiles
+/source/**
+/uploads/**
+/planetiler.jar
+
+# Keep placeholders
+!/tiles/.gitkeep
+!/source/.gitkeep
